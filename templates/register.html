@@ -1,0 +1,17 @@
+
+{% extends 'base.html' %}
+{% block content %}
+<h2>Create Account</h2>
+<form method="POST" enctype="multipart/form-data">
+<input name="name" placeholder="Full Name" required>
+<input name="email" placeholder="Email" required>
+<input name="city" placeholder="City">
+<input name="district" placeholder="District">
+<input name="nationality" placeholder="Nationality">
+<input name="username" placeholder="Username" required>
+<input name="password" type="password" placeholder="Password" required>
+<input name="dob" type="date">
+<input type="file" name="profile_pic">
+<button>Register</button>
+</form>
+{% endblock %}

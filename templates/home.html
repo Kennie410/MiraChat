@@ -1,0 +1,23 @@
+
+{% extends 'base.html' %}
+{% block content %}
+<h2>News Feed</h2>
+<form method="POST">
+<textarea name="content" placeholder="What's on your mind?" required></textarea>
+<button>Post</button>
+</form>
+
+{% for p in posts %}
+<div class="post">
+<strong>{{p[2]}}</strong>: {{p[0]}} <small>{{p[1]}}</small>
+</div>
+{% endfor %}
+
+<h3>Users</h3>
+{% for u in users %}
+<div>
+<a href="/profile/{{u[0]}}">{{u[1]}}</a> | 
+<a href="/chat/{{u[0]}}">Chat</a>
+</div>
+{% endfor %}
+{% endblock %}
